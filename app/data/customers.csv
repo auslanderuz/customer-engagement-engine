@@ -1,0 +1,9 @@
+customer_id,full_name,age,segment,tenure_months,last_engagement_days,product_type,digital_engagement_score,spend_score,risk_flag,preferred_channel
+CUST001,John Carter,34,Mass Market,14,5,Credit,82,76,0,email
+CUST002,Sarah Lin,41,Affluent,48,35,Debit,45,88,0,sms
+CUST003,David Kim,29,Mass Market,6,60,Prepaid,71,40,0,push
+CUST004,Emily Stone,52,Small Business,72,90,Credit,25,91,0,email
+CUST005,Michael Reed,38,Mass Market,24,10,Debit,91,67,1,sms
+CUST006,Ava Patel,31,Affluent,18,3,Credit,95,85,0,push
+CUST007,Noah Brooks,46,Small Business,54,120,Commercial,20,79,0,email
+CUST008,Olivia James,27,Mass Market,9,14,Prepaid,78,51,0,push

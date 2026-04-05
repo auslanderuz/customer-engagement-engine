@@ -1,0 +1,6 @@
+langgraph
+langchain
+langchain-core
+redis
+qdrant-client
+ollama
